@@ -1,0 +1,62 @@
+.tree {
+  --node: #{$mustard};
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  overflow-x: auto;
+  padding: 0.5rem 0;
+}
+
+.min {
+  --node: #f1c9a4;
+}
+
+.level {
+  display: grid;
+  grid-template-columns: repeat(var(--slots), minmax(64px, 1fr));
+  gap: 0.4rem;
+  position: relative;
+}
+
+.node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-self: center;
+  width: 100%;
+  max-width: 120px;
+  padding: 0.35rem 0.3rem;
+  border: 2px solid $ink;
+  border-radius: 10px;
+  background: var(--node);
+  text-align: center;
+}
+
+.level:first-child .node {
+  background: $red;
+  color: $paper;
+  box-shadow: 3px 3px 0 $ink;
+}
+
+.value {
+  font: 400 1rem $display;
+  line-height: 1.1;
+}
+
+.label {
+  font-size: 0.66rem;
+  font-weight: 600;
+  line-height: 1.15;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.more {
+  margin: 0;
+  text-align: center;
+  font-family: $mono;
+  font-size: 0.8rem;
+  color: $ink-soft;
+}

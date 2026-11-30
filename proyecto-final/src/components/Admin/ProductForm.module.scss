@@ -1,0 +1,66 @@
+.form {
+  padding: 1.3rem;
+  background: $paper;
+  border: 2px solid $ink;
+  box-shadow: 6px 6px 0 $mustard;
+}
+
+.title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.9rem;
+  @include tablet {
+    grid-template-columns: 1fr 1fr;
+  }
+  label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    font-weight: 700;
+    font-size: 0.9rem;
+  }
+  input:not([type="checkbox"]),
+  select {
+    @include field;
+    padding: 0.55rem 0.7rem;
+  }
+}
+
+.wide {
+  grid-column: span 2;
+}
+
+.check {
+  flex-direction: row !important;
+  align-items: center;
+  grid-column: 1 / -1;
+  input {
+    width: 1.2rem;
+    height: 1.2rem;
+    accent-color: $green;
+  }
+}
+
+.error {
+  color: $red;
+  font-weight: 700;
+}
+
+.actions {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.save {
+  @include button($green, $paper);
+}
+
+.cancel {
+  @include button($paper, $ink);
+}

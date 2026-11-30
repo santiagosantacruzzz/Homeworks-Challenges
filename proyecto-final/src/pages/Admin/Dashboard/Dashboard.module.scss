@@ -1,0 +1,93 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.kicker {
+  margin: 0;
+  @include label-caps;
+  color: $green;
+}
+
+.title {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  @include tablet {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  article {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding: 1rem 1.1rem;
+    background: #fff;
+    border: 2px solid $ink;
+    font-family: $mono;
+    @include torn(bottom, #fff);
+  }
+  span {
+    @include label-caps;
+    font-size: 0.65rem;
+    color: $ink-soft;
+  }
+  strong {
+    font: 400 1.9rem/1.1 $display;
+  }
+  small {
+    color: $ink-soft;
+  }
+  a {
+    font-weight: 700;
+    color: $red;
+  }
+}
+
+.alert strong {
+  color: $red;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.4rem;
+  @include tablet {
+    grid-template-columns: 1fr;
+  }
+}
+
+.panel {
+  padding: 1.2rem 1.2rem 1rem;
+  background: $paper;
+  border: 2px solid $ink;
+  min-width: 0;
+  h2 {
+    font-size: 1.35rem;
+  }
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+.explain {
+  margin: 0.3rem 0 0.8rem;
+  font-size: 0.88rem;
+  color: $ink-soft;
+}
+
+.restock {
+  margin: 0.8rem 0 0;
+  padding-left: 1.2rem;
+  font-size: 0.9rem;
+  b {
+    color: $red;
+    font-family: $mono;
+  }
+}
