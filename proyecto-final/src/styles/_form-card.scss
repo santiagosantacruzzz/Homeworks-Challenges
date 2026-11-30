@@ -17,14 +17,14 @@
   background: $paper;
   border: 2px solid $ink;
   box-shadow: 8px 8px 0 $red;
-  background-image: repeating-linear-gradient(0deg, transparent 0 31px, rgba(30, 74, 55, 0.12) 31px 32px);
+  background-image: repeating-linear-gradient(0deg, transparent 0 31px, rgba(223, 1, 0, 0.1) 31px 32px);
   background-position: 0 14px;
 }
 
 .kicker {
   margin: 0;
   @include label-caps;
-  color: $green;
+  color: $wine;
 }
 
 .title {
@@ -36,7 +36,7 @@
 .reason {
   margin: 0;
   padding: 0.6rem 0.8rem;
-  background: $mustard;
+  background: $yellow;
   border: 2px solid $ink;
   font-weight: 600;
 }

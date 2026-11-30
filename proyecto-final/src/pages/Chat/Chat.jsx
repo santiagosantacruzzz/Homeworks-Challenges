@@ -18,7 +18,7 @@ export default function Chat() {
           <li>Si su pregunta es de un pedido, entre desde «Mis pedidos» y queda ligada a él.</li>
         </ul>
       </aside>
-      <ChatWindow clienteId={user.id} title="Las Tres SSS" subtitle="Libreta de mensajes" pedidoId={pedido} />
+      <ChatWindow clienteId={user.id} title="Las 3 SSS" subtitle="Libreta de mensajes" pedidoId={pedido} />
     </div>
   );
 }

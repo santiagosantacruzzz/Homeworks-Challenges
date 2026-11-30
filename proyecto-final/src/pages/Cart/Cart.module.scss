@@ -28,11 +28,11 @@
 .kicker {
   margin: 0 0 0.5rem;
   @include label-caps;
-  color: $green;
+  color: $wine;
 }
 
 .undo {
-  @include button($mustard, $ink);
+  @include button($yellow, $ink);
   font-weight: 500;
 }
 
@@ -44,14 +44,14 @@
 .free {
   margin: 1.2rem 0 0;
   padding: 0.8rem 1rem;
-  border-left: 6px solid $mustard;
+  border-left: 6px solid $yellow;
   background: rgba(251, 246, 234, 0.7);
 }
 
 .got {
-  border-left-color: $green;
+  border-left-color: $wine;
   font-weight: 700;
-  color: $green;
+  color: $wine;
 }
 
 .actions {
@@ -100,7 +100,7 @@
 }
 
 .undoBig {
-  @include button($mustard, $ink);
+  @include button($yellow, $ink);
   margin: 0.5rem 0 1rem;
 }
 

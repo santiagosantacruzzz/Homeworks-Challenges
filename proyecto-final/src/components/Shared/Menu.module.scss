@@ -2,14 +2,14 @@
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: $paper;
+  background: $yellow;
   border-bottom: 2px solid $ink;
 }
 
 // Toldo de rayas rojas con borde ondulado
 .awning {
   height: 26px;
-  background: repeating-linear-gradient(90deg, $red 0 34px, $paper 34px 68px);
+  background: repeating-linear-gradient(90deg, $red 0 34px, $white 34px 68px);
   position: relative;
   &::after {
     content: "";
@@ -19,7 +19,7 @@
     bottom: -10px;
     height: 12px;
     background: radial-gradient(circle at 17px 0, $red 16px, transparent 17px) 0 0 / 68px 12px repeat-x,
-      radial-gradient(circle at 51px 0, $paper 16px, transparent 17px) 0 0 / 68px 12px repeat-x;
+      radial-gradient(circle at 51px 0, $white 16px, transparent 17px) 0 0 / 68px 12px repeat-x;
     filter: drop-shadow(0 2px 0 rgba(29, 26, 22, 0.15));
   }
 }
@@ -27,7 +27,7 @@
 .bar {
   max-width: 1240px;
   margin: 0 auto;
-  padding: 1.1rem 1.25rem 0.8rem;
+  padding: 0.9rem 1.25rem 0.6rem;
   display: flex;
   align-items: center;
   gap: 1.5rem;
@@ -35,24 +35,36 @@
 
 .brand {
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
   text-decoration: none;
   margin-right: auto;
 }
 
 .logo {
-  font-family: $display;
-  font-size: 1.9rem;
+  width: 72px;
+  height: 72px;
+  border: 3px solid $white;
+  border-radius: 12px;
+  box-shadow: 0 0 0 2px $red;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+}
+
+.script {
+  font: 400 1.9rem/1 $script;
   color: $red;
-  line-height: 1;
-  text-shadow: 2px 2px 0 rgba(29, 26, 22, 0.12);
+  text-shadow: 2px 2px 0 $white;
 }
 
 .tagline {
   @include label-caps;
   font-size: 0.64rem;
-  color: $ink-soft;
-  margin-top: 0.25rem;
+  color: $red-dark;
+  margin-top: 0.3rem;
 }
 
 .nav {
@@ -67,23 +79,23 @@
   text-decoration: none;
   font-weight: 600;
   &:hover {
-    background: $paper-2;
+    background: rgba(255, 255, 255, 0.55);
   }
 }
 
 .active {
-  background: $ink;
-  color: $paper;
+  background: $red;
+  color: $white;
   &:hover {
-    background: $ink;
+    background: $red;
   }
 }
 
 .backroom {
-  background: $green;
+  background: $wine;
   color: $paper;
   &:hover {
-    background: $green-dark;
+    background: $wine-dark;
   }
 }
 
@@ -126,7 +138,7 @@
   text-overflow: ellipsis;
   white-space: nowrap;
   font-weight: 700;
-  color: $green;
+  color: $wine;
   text-decoration: none;
 }
 
@@ -164,7 +176,7 @@
     flex-direction: column;
     align-items: stretch;
     padding: 1rem 1.25rem 1.25rem;
-    background: $paper;
+    background: $yellow;
     border-bottom: 2px solid $ink;
     box-shadow: $shadow;
   }
@@ -186,6 +198,13 @@
 
 @include phone {
   .logo {
+    width: 56px;
+    height: 56px;
+  }
+  .script {
     font-size: 1.5rem;
+  }
+  .tagline {
+    display: none;
   }
 }

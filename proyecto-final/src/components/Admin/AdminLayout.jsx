@@ -18,7 +18,8 @@ export default function AdminLayout() {
     <div className={styles.shell}>
       <aside className={styles.side}>
         <p className={styles.brand}>
-          Las Tres SSS
+          <img src="/logo.png" alt="" width="44" height="44" />
+          las 3 SSS
           <span>Trastienda</span>
         </p>
         <nav className={styles.nav} aria-label="Menú de administración">

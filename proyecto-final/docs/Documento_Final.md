@@ -36,7 +36,7 @@ Las Tres SSS es una quesera y salsamentaria del barrio Vallegrande (oriente de C
 |---|---|---|
 | Interfaz | React 19 + Vite | Componentes padres/hijos, rutas y build rápido. |
 | Navegación | React Router 7 | Rutas públicas, de usuario y de administrador con guardas. |
-| Estilos | Sass (CSS Modules, un `.module.scss` por componente) | Estilos aislados por componente, tokens y mixins compartidos. |
+| Estilos | Sass (CSS Modules, un `.module.scss` por componente) | Estilos aislados por componente; los tokens de color salen del logo de la tienda (amarillo `#FFCF00`, amarillo cinta `#FEC303`, rojo `#DF0100`, blanco). |
 | Mapas | Leaflet + React-Leaflet + OpenStreetMap | Mapa libre, sin llave de API. |
 | Backend | Supabase (PostgreSQL, Auth, Realtime, RLS) | Login real, base relacional, tiempo real y seguridad por fila sin servidor propio. |
 | Despliegue | Netlify | Build automático desde `main`; `netlify.toml` redirige todo a `index.html` (SPA). |

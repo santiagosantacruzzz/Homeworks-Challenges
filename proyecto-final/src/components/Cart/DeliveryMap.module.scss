@@ -16,11 +16,12 @@
   place-items: center;
   width: 44px;
   height: 44px;
-  border: 3px solid $ink;
+  border: 3px solid $white;
   border-radius: 50%;
+  outline: 2px solid $red;
   background: $red;
   color: $paper;
-  font: 400 0.8rem $display;
+  font: 400 0.95rem $script;
   box-shadow: 2px 2px 0 $ink;
 }
 
@@ -29,7 +30,7 @@
   height: 26px;
   border: 3px solid $ink;
   border-radius: 50% 50% 50% 0;
-  background: $mustard;
+  background: $yellow;
   transform: rotate(-45deg);
   box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.3);
 }
@@ -43,7 +44,7 @@
   transform: translateX(-50%);
   padding: 0.5rem 0.9rem;
   border: 2px solid $ink;
-  background: $mustard;
+  background: $yellow;
   font-weight: 700;
   pointer-events: none;
   white-space: nowrap;

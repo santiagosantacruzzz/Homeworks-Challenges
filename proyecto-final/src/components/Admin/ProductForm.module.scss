@@ -2,7 +2,7 @@
   padding: 1.3rem;
   background: $paper;
   border: 2px solid $ink;
-  box-shadow: 6px 6px 0 $mustard;
+  box-shadow: 6px 6px 0 $yellow;
 }
 
 .title {
@@ -42,7 +42,7 @@
   input {
     width: 1.2rem;
     height: 1.2rem;
-    accent-color: $green;
+    accent-color: $wine;
   }
 }
 
@@ -58,7 +58,7 @@
 }
 
 .save {
-  @include button($green, $paper);
+  @include button($wine, $paper);
 }
 
 .cancel {

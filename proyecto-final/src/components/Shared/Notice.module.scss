@@ -11,7 +11,8 @@
 }
 
 .warn {
-  background: $mustard;
+  background: $white;
+  color: $red-dark;
 }
 
 .error {
@@ -20,7 +21,9 @@
 }
 
 .ok {
-  background: #cfe3d3;
+  background: $white;
+  color: $red-dark;
+  font-weight: 700;
 }
 
 .inline {
