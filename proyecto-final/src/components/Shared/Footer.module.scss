@@ -1,0 +1,38 @@
+.footer {
+  background: $green;
+  color: $paper;
+  border-top: 2px solid $ink;
+}
+
+.inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 1.6rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 2rem;
+}
+
+.brand {
+  margin: 0;
+  font-family: $display;
+  font-size: 1.4rem;
+  color: $mustard;
+}
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-weight: 500;
+}
+
+.small {
+  margin: 0 0 0 auto;
+  font-size: 0.8rem;
+  opacity: 0.75;
+}

@@ -1,0 +1,191 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: $paper;
+  border-bottom: 2px solid $ink;
+}
+
+// Toldo de rayas rojas con borde ondulado
+.awning {
+  height: 26px;
+  background: repeating-linear-gradient(90deg, $red 0 34px, $paper 34px 68px);
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -10px;
+    height: 12px;
+    background: radial-gradient(circle at 17px 0, $red 16px, transparent 17px) 0 0 / 68px 12px repeat-x,
+      radial-gradient(circle at 51px 0, $paper 16px, transparent 17px) 0 0 / 68px 12px repeat-x;
+    filter: drop-shadow(0 2px 0 rgba(29, 26, 22, 0.15));
+  }
+}
+
+.bar {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 1.1rem 1.25rem 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  margin-right: auto;
+}
+
+.logo {
+  font-family: $display;
+  font-size: 1.9rem;
+  color: $red;
+  line-height: 1;
+  text-shadow: 2px 2px 0 rgba(29, 26, 22, 0.12);
+}
+
+.tagline {
+  @include label-caps;
+  font-size: 0.64rem;
+  color: $ink-soft;
+  margin-top: 0.25rem;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.link {
+  padding: 0.45rem 0.7rem;
+  border-radius: $radius;
+  text-decoration: none;
+  font-weight: 600;
+  &:hover {
+    background: $paper-2;
+  }
+}
+
+.active {
+  background: $ink;
+  color: $paper;
+  &:hover {
+    background: $ink;
+  }
+}
+
+.backroom {
+  background: $green;
+  color: $paper;
+  &:hover {
+    background: $green-dark;
+  }
+}
+
+.cart {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-left: 0.4rem;
+  padding: 0.4rem 0.5rem 0.4rem 0.8rem;
+  font-family: $mono;
+  font-weight: 700;
+  text-decoration: none;
+  border: 2px dashed $ink;
+  border-radius: $radius;
+  background: #fff;
+}
+
+.count {
+  min-width: 1.6rem;
+  padding: 0.15rem 0.35rem;
+  border-radius: 999px;
+  background: $red;
+  color: $paper;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.account {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-left: 0.4rem;
+  padding-left: 0.75rem;
+  border-left: 2px solid $line;
+}
+
+.who {
+  max-width: 14ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 700;
+  color: $green;
+  text-decoration: none;
+}
+
+.logout {
+  border: 0;
+  background: none;
+  color: $red;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.join {
+  @include button($red, $paper);
+  padding: 0.5rem 0.85rem;
+  text-decoration: none;
+}
+
+.burger {
+  @include button($paper, $ink);
+  display: none;
+  padding: 0.5rem 0.8rem;
+}
+
+@include tablet {
+  .burger {
+    display: inline-flex;
+  }
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1rem 1.25rem 1.25rem;
+    background: $paper;
+    border-bottom: 2px solid $ink;
+    box-shadow: $shadow;
+  }
+  .open {
+    display: flex;
+  }
+  .cart,
+  .account {
+    margin-left: 0;
+  }
+  .account {
+    border-left: 0;
+    padding-left: 0;
+    padding-top: 0.6rem;
+    border-top: 2px solid $line;
+    justify-content: space-between;
+  }
+}
+
+@include phone {
+  .logo {
+    font-size: 1.5rem;
+  }
+}

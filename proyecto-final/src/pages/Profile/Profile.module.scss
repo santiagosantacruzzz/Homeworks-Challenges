@@ -1,0 +1,11 @@
+@use "form-card";
+
+.card {
+  margin: 0 auto;
+}
+
+.email {
+  margin: -0.6rem 0 0;
+  font-family: $mono;
+  color: $ink-soft;
+}
