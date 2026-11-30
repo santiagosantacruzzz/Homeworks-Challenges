@@ -1,0 +1,36 @@
+.page {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.8fr) minmax(0, 1.6fr);
+  gap: 2rem;
+  align-items: start;
+  @include tablet {
+    grid-template-columns: 1fr;
+  }
+}
+
+.title {
+  font-size: clamp(2rem, 4.5vw, 2.8rem);
+  color: $red;
+}
+
+.aside p {
+  color: $ink-soft;
+}
+
+.facts {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+  li {
+    padding: 0.55rem 0 0.55rem 1.4rem;
+    border-bottom: 1px dashed $line;
+    position: relative;
+    &::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: $green;
+      font-weight: 700;
+    }
+  }
+}

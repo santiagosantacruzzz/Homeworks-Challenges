@@ -1,0 +1,192 @@
+.ticket {
+  padding: 1.3rem 1.3rem 1.1rem;
+  background: $paper;
+  border: 2px solid $ink;
+  box-shadow: 5px 5px 0 $ink;
+  transition: box-shadow 0.3s;
+}
+
+.highlight {
+  box-shadow: 5px 5px 0 $red, 0 0 0 4px $mustard;
+}
+
+.cancelled {
+  opacity: 0.6;
+  box-shadow: none;
+  .total {
+    text-decoration: line-through;
+  }
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.number {
+  margin: 0;
+  font: 400 1.4rem $display;
+}
+
+.date {
+  margin: 0.1rem 0 0;
+  font-family: $mono;
+  font-size: 0.85rem;
+  color: $ink-soft;
+}
+
+.badge {
+  padding: 0.3rem 0.65rem;
+  border: 2px solid $ink;
+  border-radius: 999px;
+  @include label-caps;
+  white-space: nowrap;
+}
+
+.pendiente {
+  background: $mustard;
+}
+.preparando {
+  background: #f1c9a4;
+}
+.en_camino {
+  background: $red;
+  color: $paper;
+}
+.entregado {
+  background: $green;
+  color: $paper;
+}
+.cancelado {
+  background: $paper-2;
+}
+
+.rail {
+  display: flex;
+  margin: 1.2rem 0 0.4rem;
+  padding: 0;
+  list-style: none;
+
+  li {
+    position: relative;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: $ink-soft;
+    text-align: center;
+
+    // tramo hacia el paso anterior
+    &:not(:first-child)::before {
+      content: "";
+      position: absolute;
+      top: 8px;
+      right: 50%;
+      width: 100%;
+      height: 3px;
+      background: $line;
+    }
+  }
+
+  .done {
+    color: $ink;
+    &::before {
+      background: $red !important;
+    }
+    .dot {
+      background: $red;
+    }
+  }
+
+  li[aria-current="step"] .dot {
+    box-shadow: 0 0 0 4px rgba(177, 38, 29, 0.25);
+    animation: pulse 1.6s infinite;
+  }
+}
+
+.dot {
+  position: relative;
+  z-index: 1;
+  width: 18px;
+  height: 18px;
+  border: 2px solid $ink;
+  border-radius: 50%;
+  background: $paper;
+}
+
+@keyframes pulse {
+  50% {
+    box-shadow: 0 0 0 8px rgba(177, 38, 29, 0);
+  }
+}
+
+.items {
+  margin: 1rem 0 0;
+  padding: 0.8rem 0 0;
+  list-style: none;
+  border-top: 2px dashed $line;
+  font-family: $mono;
+  font-size: 0.9rem;
+  li {
+    display: grid;
+    grid-template-columns: 5.5rem 1fr auto;
+    gap: 0.5rem;
+    padding: 0.15rem 0;
+  }
+}
+
+.itemName {
+  text-transform: uppercase;
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-top: 0.8rem;
+  padding-top: 0.8rem;
+  border-top: 2px solid $ink;
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.88rem;
+}
+
+.address {
+  color: $ink-soft;
+}
+
+.total {
+  font: 400 1.6rem $display;
+  color: $red;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.chat {
+  @include button($paper, $ink);
+  padding: 0.5rem 0.8rem;
+  font-size: 0.88rem;
+}
+
+.cancel {
+  border: 0;
+  background: none;
+  color: $red;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}

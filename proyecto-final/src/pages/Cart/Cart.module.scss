@@ -1,0 +1,110 @@
+.page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 440px);
+  gap: 2.5rem;
+  align-items: start;
+  @include tablet {
+    grid-template-columns: 1fr;
+  }
+}
+
+.title {
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  color: $red;
+}
+
+.lead {
+  max-width: 44ch;
+  margin: 0.6rem 0 1.5rem;
+  color: $ink-soft;
+}
+
+.undoBox {
+  padding: 1rem 1.1rem;
+  border: 2px solid $ink;
+  background: $paper;
+}
+
+.kicker {
+  margin: 0 0 0.5rem;
+  @include label-caps;
+  color: $green;
+}
+
+.undo {
+  @include button($mustard, $ink);
+  font-weight: 500;
+}
+
+.muted {
+  margin: 0;
+  color: $ink-soft;
+}
+
+.free {
+  margin: 1.2rem 0 0;
+  padding: 0.8rem 1rem;
+  border-left: 6px solid $mustard;
+  background: rgba(251, 246, 234, 0.7);
+}
+
+.got {
+  border-left-color: $green;
+  font-weight: 700;
+  color: $green;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem 1.2rem;
+  margin-top: 1.6rem;
+}
+
+.order {
+  @include button($red, $paper);
+  padding: 0.95rem 1.5rem;
+  font-size: 1.05rem;
+}
+
+.more {
+  font-weight: 700;
+}
+
+.clear {
+  border: 0;
+  background: none;
+  color: $red;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.paper {
+  // la tirilla sale de la "caja registradora"
+  padding-top: 14px;
+  border-top: 12px solid $ink;
+  border-radius: 6px 6px 0 0;
+}
+
+.empty {
+  max-width: 520px;
+  margin: 3rem auto;
+  text-align: center;
+  h1 {
+    font-size: 2.4rem;
+  }
+  p {
+    color: $ink-soft;
+  }
+}
+
+.undoBig {
+  @include button($mustard, $ink);
+  margin: 0.5rem 0 1rem;
+}
+
+.back {
+  @include button;
+  text-decoration: none;
+}
