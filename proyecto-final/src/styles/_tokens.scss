@@ -1,0 +1,101 @@
+// Paleta de la tienda: papel kraft, rojo de toldo, verde de mostrador, mostaza
+$kraft: #ecdfc3;
+$paper: #fbf6ea;
+$paper-2: #f4ecd9;
+$ink: #1d1a16;
+$ink-soft: #5b5348;
+$red: #b1261d;
+$red-dark: #8a1b14;
+$green: #1e4a37;
+$green-dark: #143326;
+$mustard: #e2a634;
+$chalk: #ece8dc;
+$line: rgba(29, 26, 22, 0.16);
+
+$display: "Caprasimo", Georgia, serif;
+$body: "Instrument Sans", system-ui, sans-serif;
+$mono: "Courier Prime", "Courier New", monospace;
+
+$radius: 6px;
+$shadow: 0 1px 0 rgba(29, 26, 22, 0.08), 0 10px 24px -14px rgba(29, 26, 22, 0.45);
+
+@mixin phone {
+  @media (max-width: 720px) {
+    @content;
+  }
+}
+
+@mixin tablet {
+  @media (max-width: 1024px) {
+    @content;
+  }
+}
+
+// Borde en zigzag como papel de caja registradora rasgado
+@mixin torn($side: bottom, $color: $paper) {
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    #{$side}: -9px;
+    height: 10px;
+    background:
+      linear-gradient(-45deg, transparent 6px, $color 0) 0 0 / 12px 10px repeat-x,
+      linear-gradient(45deg, transparent 6px, $color 0) 0 0 / 12px 10px repeat-x;
+    @if $side == top {
+      transform: scaleY(-1);
+    }
+  }
+}
+
+@mixin label-caps {
+  font-family: $body;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+@mixin button($bg: $ink, $fg: $paper) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.1rem;
+  border: 2px solid $ink;
+  border-radius: $radius;
+  background: $bg;
+  color: $fg;
+  font: 700 0.95rem/1 $body;
+  cursor: pointer;
+  box-shadow: 3px 3px 0 $ink;
+  transition: transform 0.12s, box-shadow 0.12s;
+  &:hover:not(:disabled) {
+    transform: translate(-1px, -1px);
+    box-shadow: 4px 4px 0 $ink;
+  }
+  &:active:not(:disabled) {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 $ink;
+  }
+  &:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+}
+
+@mixin field {
+  width: 100%;
+  padding: 0.7rem 0.85rem;
+  border: 2px solid $ink;
+  border-radius: $radius;
+  background: $paper;
+  font: 500 1rem $body;
+  color: $ink;
+  &:focus {
+    outline: 3px solid $mustard;
+    outline-offset: 1px;
+  }
+}
