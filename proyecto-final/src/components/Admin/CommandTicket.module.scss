@@ -45,11 +45,11 @@
 }
 
 .selected {
-  background: #fdf1c9;
+  background: #fff1b0;
   &::after {
     background:
-      linear-gradient(-45deg, transparent 6px, #fdf1c9 0) 0 0 / 12px 10px repeat-x,
-      linear-gradient(45deg, transparent 6px, #fdf1c9 0) 0 0 / 12px 10px repeat-x;
+      linear-gradient(-45deg, transparent 6px, #fff1b0 0) 0 0 / 12px 10px repeat-x,
+      linear-gradient(45deg, transparent 6px, #fff1b0 0) 0 0 / 12px 10px repeat-x;
   }
 }
 
@@ -62,7 +62,7 @@
 
 @keyframes glow {
   50% {
-    box-shadow: 0 0 0 6px $mustard;
+    box-shadow: 0 0 0 6px $yellow;
   }
 }
 

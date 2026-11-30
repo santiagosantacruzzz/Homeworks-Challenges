@@ -66,3 +66,4 @@ Cada módulo se trabajó en su rama y se mezcló en `main`:
 | `feature/tienda` | Mostrador, tirilla, checkout con mapa, mis pedidos y chat |
 | `feature/trastienda` | Panel del administrador |
 | `docs/entrega` | Documento final y README |
+| `feature/identidad-visual` | Paleta, tipografías y logo de la Tienda y Quesera Las 3 SSS |

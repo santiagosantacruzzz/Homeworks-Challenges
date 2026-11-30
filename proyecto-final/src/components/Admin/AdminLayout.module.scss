@@ -14,11 +14,11 @@
   display: flex;
   flex-direction: column;
   padding: 1.5rem 1rem;
-  background: $green;
+  background: $wine;
   color: $paper;
   border-right: 3px solid $ink;
   // tablones de madera tenues
-  background-image: repeating-linear-gradient(0deg, transparent 0 56px, rgba(0, 0, 0, 0.1) 56px 58px);
+  background-image: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.04) 0 34px, transparent 34px 68px);
 
   @include tablet {
     position: static;
@@ -35,8 +35,14 @@
 
 .brand {
   margin: 0 0 1.8rem 0.4rem;
-  font: 400 1.5rem/1 $display;
-  color: $mustard;
+  font: 400 1.7rem/1 $script;
+  color: $yellow;
+  img {
+    display: block;
+    margin-bottom: 0.5rem;
+    border: 2px solid $white;
+    border-radius: 8px;
+  }
   span {
     display: block;
     margin-top: 0.3rem;
@@ -102,7 +108,7 @@
 }
 
 .front {
-  @include button($mustard, $ink);
+  @include button($yellow, $ink);
   padding: 0.55rem 0.8rem;
 }
 

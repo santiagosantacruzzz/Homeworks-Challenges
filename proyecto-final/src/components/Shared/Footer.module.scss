@@ -1,6 +1,6 @@
 .footer {
-  background: $green;
-  color: $paper;
+  background: $red;
+  color: $white;
   border-top: 2px solid $ink;
 }
 
@@ -16,9 +16,10 @@
 
 .brand {
   margin: 0;
-  font-family: $display;
-  font-size: 1.4rem;
-  color: $mustard;
+  font-family: $script;
+  font-size: 1.8rem;
+  color: $yellow;
+  text-shadow: 2px 2px 0 $red-dark;
 }
 
 .facts {

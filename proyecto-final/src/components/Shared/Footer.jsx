@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer className={styles.footer}>
       <div className={styles.inner}>
-        <p className={styles.brand}>Las Tres SSS</p>
+        <p className={styles.brand}>las 3 SSS</p>
         <ul className={styles.facts}>
           <li>Domicilios de {DELIVERY.opens}:00 a. m. a {DELIVERY.closes - 12}:00 p. m.</li>
           <li>Envío gratis desde {money(DELIVERY.freeFrom)}</li>

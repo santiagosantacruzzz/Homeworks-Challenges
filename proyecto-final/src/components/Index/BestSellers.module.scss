@@ -2,13 +2,13 @@
   padding: 1.4rem 1.3rem 1.2rem;
   background: $paper;
   border: 2px solid $ink;
-  box-shadow: 6px 6px 0 $green;
+  box-shadow: 6px 6px 0 $wine;
 }
 
 .kicker {
   margin: 0 0 0.3rem;
   @include label-caps;
-  color: $green;
+  color: $wine;
 }
 
 .title {
@@ -80,7 +80,7 @@ li:first-child .pos {
     position: absolute;
     inset: 0 auto 0 0;
     width: var(--w);
-    background: $mustard;
+    background: $yellow;
     border-radius: 3px;
   }
 }

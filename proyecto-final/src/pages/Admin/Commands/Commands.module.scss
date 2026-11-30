@@ -15,7 +15,7 @@
 .kicker {
   margin: 0;
   @include label-caps;
-  color: $green;
+  color: $wine;
 }
 
 .title {
@@ -30,7 +30,7 @@
 // Riel metálico donde cuelgan las comandas
 .railBox {
   padding: 0.8rem 1rem 1.6rem;
-  background: #3a2c20;
+  background: $wine-dark;
   border: 2px solid $ink;
   border-radius: $radius;
   box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.5);
@@ -47,7 +47,7 @@
   font-size: 0.8rem;
   color: $chalk;
   span:nth-child(2) {
-    color: $mustard;
+    color: $yellow;
     font-weight: 700;
   }
 }
@@ -114,7 +114,7 @@
   padding: 1.4rem;
   background: $paper;
   border: 2px solid $ink;
-  box-shadow: 6px 6px 0 $green;
+  box-shadow: 6px 6px 0 $wine;
   @include tablet {
     grid-template-columns: 1fr;
   }
@@ -138,8 +138,8 @@
 .noteBox {
   margin-top: 0.6rem !important;
   padding: 0.5rem 0.7rem;
-  background: #fdf1c9;
-  border-left: 4px solid $mustard;
+  background: #fff1b0;
+  border-left: 4px solid $yellow;
   font-style: italic;
 }
 
@@ -174,7 +174,7 @@
 }
 
 .advance {
-  @include button($green, $paper);
+  @include button($wine, $paper);
 }
 
 .secondary {

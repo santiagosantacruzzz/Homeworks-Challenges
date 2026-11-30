@@ -55,19 +55,19 @@ export default function DeliveryMap({ point, route, onPick, height = 420, showGr
         />
         {showGraph &&
           streets.map((s) => (
-            <Polyline key={s.key} positions={s.coords} pathOptions={{ color: "#1e4a37", weight: 3, opacity: 0.28 }} />
+            <Polyline key={s.key} positions={s.coords} pathOptions={{ color: "#a80b05", weight: 3, opacity: 0.25 }} />
           ))}
         {showGraph &&
           [...graph.nodes.values()].map((n) => (
-            <CircleMarker key={n.id} center={[n.lat, n.lng]} radius={2.5} pathOptions={{ color: "#1e4a37", opacity: 0.5, fillOpacity: 0.5 }}>
+            <CircleMarker key={n.id} center={[n.lat, n.lng]} radius={2.5} pathOptions={{ color: "#a80b05", opacity: 0.5, fillOpacity: 0.5 }}>
               <Tooltip direction="top">{n.label}</Tooltip>
             </CircleMarker>
           ))}
         {route && (
-          <Polyline positions={route.coords} pathOptions={{ color: "#b1261d", weight: 6, opacity: 0.9, lineCap: "round" }} />
+          <Polyline positions={route.coords} pathOptions={{ color: "#df0100", weight: 6, opacity: 0.9, lineCap: "round" }} />
         )}
         <Marker position={[store.lat, store.lng]} icon={storeIcon}>
-          <Tooltip direction="right" offset={[18, 0]}>Las Tres SSS · {store.label}</Tooltip>
+          <Tooltip direction="right" offset={[18, 0]}>Las 3 SSS · {store.label}</Tooltip>
         </Marker>
         {point && <Marker position={[point.lat, point.lng]} icon={homeIcon} />}
         {onPick && <ClickCatcher onPick={onPick} />}

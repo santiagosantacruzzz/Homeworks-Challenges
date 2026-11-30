@@ -29,8 +29,11 @@ export default function Menu() {
       <div className={styles.awning} aria-hidden="true" />
       <div className={styles.bar}>
         <Link to="/" className={styles.brand} onClick={close}>
-          <span className={styles.logo}>Las Tres SSS</span>
-          <span className={styles.tagline}>Quesera y salsamentaria · Vallegrande</span>
+          <img src="/logo.png" alt="Tienda y Quesera Las 3 SSS" className={styles.logo} width="72" height="72" />
+          <span className={styles.brandText}>
+            <span className={styles.script}>las 3 SSS</span>
+            <span className={styles.tagline}>Tienda y quesera · Vallegrande</span>
+          </span>
         </Link>
 
         <button

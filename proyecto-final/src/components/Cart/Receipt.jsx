@@ -11,8 +11,8 @@ export default function Receipt({ items, subtotal, extra = [], onSet, onRemove, 
   return (
     <div className={styles.receipt}>
       <header className={styles.head}>
-        <p className={styles.shop}>LAS TRES SSS</p>
-        <p>Quesera y salsamentaria</p>
+        <p className={styles.shop}>LAS 3 SSS</p>
+        <p>Tienda y quesera</p>
         <p>Vallegrande · Cali</p>
         <p className={styles.rule}>{title}</p>
       </header>

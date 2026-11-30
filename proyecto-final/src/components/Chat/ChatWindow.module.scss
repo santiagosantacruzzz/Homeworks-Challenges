@@ -14,7 +14,7 @@
   align-items: center;
   gap: 1rem;
   padding: 0.9rem 1.1rem;
-  background: $green;
+  background: $wine;
   color: $paper;
   border-bottom: 2px solid $ink;
 }
@@ -37,7 +37,7 @@
   border-radius: 999px;
   &::before {
     content: "● ";
-    color: #7ee0a5;
+    color: $yellow;
   }
 }
 
@@ -48,8 +48,8 @@
   padding: 1rem 1.1rem 1rem 3rem;
   background:
     linear-gradient(90deg, transparent 2.2rem, rgba(177, 38, 29, 0.45) 2.2rem, rgba(177, 38, 29, 0.45) calc(2.2rem + 2px), transparent calc(2.2rem + 2px)),
-    repeating-linear-gradient(0deg, transparent 0 27px, rgba(30, 74, 55, 0.13) 27px 28px),
-    #fffdf6;
+    repeating-linear-gradient(0deg, transparent 0 27px, rgba(223, 1, 0, 0.1) 27px 28px),
+    #fffdf3;
 }
 
 .empty {
@@ -95,12 +95,12 @@
 
 .mine {
   align-self: flex-end;
-  background: #fdf1c9;
+  background: #fff1b0;
   border-radius: 12px 2px 12px 12px;
 }
 
 .store .who {
-  color: $green;
+  color: $wine;
 }
 
 .who {
@@ -124,7 +124,7 @@
     font-size: 0.82rem;
     cursor: pointer;
     &:hover {
-      background: $mustard;
+      background: $yellow;
     }
   }
 }

@@ -7,7 +7,7 @@
 }
 
 .highlight {
-  box-shadow: 5px 5px 0 $red, 0 0 0 4px $mustard;
+  box-shadow: 5px 5px 0 $red, 0 0 0 4px $yellow;
 }
 
 .cancelled {
@@ -46,7 +46,7 @@
 }
 
 .pendiente {
-  background: $mustard;
+  background: $yellow;
 }
 .preparando {
   background: #f1c9a4;
@@ -56,7 +56,7 @@
   color: $paper;
 }
 .entregado {
-  background: $green;
+  background: $wine;
   color: $paper;
 }
 .cancelado {

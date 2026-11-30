@@ -46,7 +46,7 @@
     color: $ink-soft;
   }
   &:focus-within {
-    outline: 3px solid $mustard;
+    outline: 3px solid $yellow;
   }
 }
 
@@ -73,7 +73,7 @@
 .kicker {
   margin: 0;
   @include label-caps;
-  color: $green;
+  color: $wine;
 }
 
 .routeText {

@@ -1,18 +1,22 @@
-// Paleta de la tienda: papel kraft, rojo de toldo, verde de mostrador, mostaza
-$kraft: #ecdfc3;
-$paper: #fbf6ea;
-$paper-2: #f4ecd9;
-$ink: #1d1a16;
-$ink-soft: #5b5348;
-$red: #b1261d;
-$red-dark: #8a1b14;
-$green: #1e4a37;
-$green-dark: #143326;
-$mustard: #e2a634;
-$chalk: #ece8dc;
-$line: rgba(29, 26, 22, 0.16);
+// Paleta tomada del logo de la Tienda y Quesera Las 3 SSS
+$yellow: #ffcf00; // fondo del logo
+$yellow-2: #fec303; // cinta de las SSS
+$red: #df0100; // letras del logo
+$red-dark: #a80b05; // sombra del rojo para hover y texto sobre amarillo
+$wine: #a80b05; // acento oscuro (antes verde)
+$wine-dark: #7d0803;
+$white: #ffffff;
 
-$display: "Caprasimo", Georgia, serif;
+$page: #fff3bf; // amarillo suave para leer cómodo
+$paper: #fffdf3;
+$paper-2: #fff1c4;
+$ink: #1f1300;
+$ink-soft: #5c4a1f;
+$chalk: #fff7da;
+$line: rgba(31, 19, 0, 0.16);
+
+$display: "Anton", Impact, "Arial Narrow", sans-serif; // titulares condensados como TIENDA Y QUESERA
+$script: "Lobster", "Brush Script MT", cursive; // la cursiva de "las 3" y las SSS
 $body: "Instrument Sans", system-ui, sans-serif;
 $mono: "Courier Prime", "Courier New", monospace;
 
@@ -95,7 +99,7 @@ $shadow: 0 1px 0 rgba(29, 26, 22, 0.08), 0 10px 24px -14px rgba(29, 26, 22, 0.45
   font: 500 1rem $body;
   color: $ink;
   &:focus {
-    outline: 3px solid $mustard;
+    outline: 3px solid $yellow;
     outline-offset: 1px;
   }
 }
