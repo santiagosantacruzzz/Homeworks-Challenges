@@ -1,0 +1,129 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.kicker {
+  margin: 0;
+  @include label-caps;
+  color: $green;
+}
+
+.title {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+.add {
+  @include button($red, $paper);
+}
+
+.filter {
+  @include field;
+  max-width: 420px;
+}
+
+.tableWrap {
+  overflow-x: auto;
+  border: 2px solid $ink;
+  background: $paper;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+
+  th {
+    padding: 0.7rem 0.8rem;
+    background: $ink;
+    color: $paper;
+    text-align: left;
+    @include label-caps;
+  }
+  td {
+    padding: 0.6rem 0.8rem;
+    border-bottom: 1px solid $line;
+    vertical-align: middle;
+  }
+  tbody tr:hover {
+    background: $paper-2;
+  }
+  small {
+    color: $ink-soft;
+  }
+}
+
+.num {
+  text-align: right !important;
+  font-family: $mono;
+  white-space: nowrap;
+}
+
+.low td:nth-child(4) {
+  color: $red;
+  font-weight: 700;
+}
+
+.hidden {
+  opacity: 0.55;
+}
+
+.tag {
+  margin-left: 0.5rem;
+  padding: 0.05rem 0.4rem;
+  border: 1px solid $ink;
+  font-size: 0.72rem;
+}
+
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  button {
+    width: 1.7rem;
+    height: 1.7rem;
+    border: 1.5px solid $ink;
+    border-radius: 4px;
+    background: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    &:hover {
+      background: $mustard;
+    }
+  }
+  span {
+    min-width: 2.4rem;
+    text-align: center;
+  }
+}
+
+.rowActions {
+  white-space: nowrap;
+  text-align: right;
+  button {
+    margin-left: 0.4rem;
+    padding: 0.35rem 0.7rem;
+    border: 1.5px solid $ink;
+    border-radius: 4px;
+    background: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    &:hover {
+      background: $paper-2;
+    }
+  }
+}
+
+.del {
+  color: $red;
+  border-style: dashed !important;
+}
