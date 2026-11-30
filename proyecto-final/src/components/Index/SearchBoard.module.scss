@@ -1,0 +1,163 @@
+// Tablero de tiza con marco de madera
+.board {
+  position: relative;
+  padding: 2rem 2rem 1.6rem;
+  background:
+    radial-gradient(ellipse at 20% 10%, rgba(255, 255, 255, 0.06), transparent 60%),
+    radial-gradient(ellipse at 80% 90%, rgba(255, 255, 255, 0.04), transparent 50%),
+    #23322b;
+  color: $chalk;
+  border: 10px solid #7a5230;
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 2px #5d3d22, inset 0 0 40px rgba(0, 0, 0, 0.45), $shadow;
+
+  @include phone {
+    padding: 1.4rem 1.1rem 1.2rem;
+    border-width: 7px;
+  }
+}
+
+.head {
+  margin-bottom: 1.2rem;
+}
+
+.title {
+  font-size: clamp(2rem, 5vw, 3.3rem);
+  color: #fffbe9;
+  text-shadow: 0 0 1px rgba(255, 255, 255, 0.6), 1px 1px 0 rgba(0, 0, 0, 0.3);
+}
+
+.sub {
+  margin: 0.5rem 0 0;
+  max-width: 52ch;
+  color: rgba(236, 232, 220, 0.8);
+}
+
+.field input {
+  width: 100%;
+  padding: 0.75rem 0.2rem;
+  border: 0;
+  border-bottom: 3px dashed rgba(236, 232, 220, 0.7);
+  background: transparent;
+  color: #fff;
+  font: 400 clamp(1.4rem, 3.4vw, 2rem) $display;
+  letter-spacing: 0.02em;
+  &::placeholder {
+    color: rgba(236, 232, 220, 0.35);
+  }
+  &:focus {
+    outline: none;
+    border-bottom-color: $mustard;
+  }
+  &::-webkit-search-cancel-button {
+    filter: invert(1);
+  }
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.trace {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.2rem;
+  margin-top: 0.9rem;
+  font-family: $mono;
+}
+
+.traceLabel {
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(236, 232, 220, 0.65);
+}
+
+.letters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-width: 1.8rem;
+    height: 1.8rem;
+    padding: 0 0.3rem;
+    margin-right: 0.9rem;
+    border: 2px solid currentColor;
+    border-radius: 50%;
+    font-weight: 700;
+
+    &:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      right: -0.95rem;
+      width: 0.8rem;
+      border-top: 2px solid rgba(236, 232, 220, 0.5);
+    }
+  }
+}
+
+.root {
+  border-radius: 4px !important;
+  font-size: 0.7rem;
+  color: rgba(236, 232, 220, 0.6);
+}
+
+.ok {
+  color: #9be3b3;
+}
+
+.miss {
+  color: #ff9a8f;
+  text-decoration: line-through;
+  border-style: dashed !important;
+}
+
+.count {
+  margin-left: auto;
+  padding: 0.2rem 0.6rem;
+  background: $mustard;
+  color: $ink;
+  font-weight: 700;
+  border-radius: 3px;
+}
+
+.suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.8rem 0 0;
+  padding: 0;
+  list-style: none;
+
+  button {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.35rem;
+    padding: 0.35rem 0.7rem;
+    background: rgba(236, 232, 220, 0.1);
+    border: 1px solid rgba(236, 232, 220, 0.35);
+    border-radius: 999px;
+    color: $chalk;
+    font-family: $mono;
+    cursor: pointer;
+    &:hover {
+      background: rgba(236, 232, 220, 0.22);
+    }
+  }
+  small {
+    opacity: 0.6;
+  }
+}

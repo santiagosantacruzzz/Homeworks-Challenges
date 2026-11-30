@@ -1,0 +1,146 @@
+.tag {
+  --accent: #{$red};
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 1.6rem 1.1rem 1rem;
+  background: $paper;
+  border: 2px solid $ink;
+  // esquinas superiores recortadas como etiqueta colgante
+  clip-path: polygon(14% 0, 86% 0, 100% 9%, 100% 100%, 0 100%, 0 9%);
+  transition: transform 0.18s ease;
+  transform-origin: 50% 0;
+
+  &:hover {
+    transform: rotate(-1.2deg);
+  }
+  &:nth-child(3n + 2):hover {
+    transform: rotate(1deg);
+  }
+
+  // franja de color de la categoría
+  &::before {
+    content: "";
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 6px;
+    background: var(--accent);
+  }
+}
+
+.quesos {
+  --accent: #{$mustard};
+}
+.carnes-frias {
+  --accent: #{$red};
+}
+.embutidos {
+  --accent: #{$red-dark};
+}
+.huevos {
+  --accent: #d8b98a;
+}
+.despensa {
+  --accent: #{$green};
+}
+
+.hole {
+  position: absolute;
+  top: 0.55rem;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  margin-left: -7px;
+  border: 2px solid $ink;
+  border-radius: 50%;
+  background: $kraft;
+}
+
+.rank {
+  position: absolute;
+  top: 1.75rem;
+  right: 0.9rem;
+  @include label-caps;
+  font-size: 0.6rem;
+  color: $red;
+}
+
+.mark {
+  display: grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: $paper;
+  font: 400 1.1rem $display;
+  border: 2px solid $ink;
+}
+
+.name {
+  font-size: 1.3rem;
+}
+
+.desc {
+  margin: 0.35rem 0 0;
+  font-size: 0.88rem;
+  color: $ink-soft;
+}
+
+.price {
+  margin: auto 0 0;
+  padding-top: 0.9rem;
+  font: 400 1.75rem/1 $display;
+  color: $red;
+  span {
+    display: block;
+    margin-top: 0.25rem;
+    font: 700 0.72rem $body;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: $ink-soft;
+  }
+}
+
+.foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+  padding-top: 0.8rem;
+  border-top: 2px dashed $line;
+}
+
+.stock {
+  font-family: $mono;
+  font-size: 0.85rem;
+  color: $green;
+}
+
+.low {
+  color: $red;
+  font-weight: 700;
+}
+
+.add {
+  @include button($ink, $paper);
+  position: relative;
+  padding: 0.55rem 0.8rem;
+  font-family: $mono;
+}
+
+.inCart {
+  position: absolute;
+  top: -0.7rem;
+  right: -0.7rem;
+  min-width: 1.4rem;
+  padding: 0.15rem 0.3rem;
+  border: 2px solid $ink;
+  border-radius: 999px;
+  background: $mustard;
+  color: $ink;
+  font: 700 0.72rem $body;
+  font-style: normal;
+}
