@@ -50,7 +50,7 @@ Base de datos: ejecutar `supabase/schema.sql` y luego `supabase/seed.sql` en el 
 ## Despliegue en Netlify
 
 1. *Add new site → Import from Git* y escoger este repositorio (rama `main`).
-2. Build command `npm run build`, publish directory `dist` (ya están en `netlify.toml`).
+2. **Base directory: `proyecto-final`**. Build command `npm run build` y publish directory `dist` se leen solos de `netlify.toml`.
 3. En *Site configuration → Environment variables* agregar `VITE_SUPABASE_URL` y `VITE_SUPABASE_KEY`.
 4. En Supabase, *Authentication → URL Configuration*, poner la URL de Netlify como *Site URL*.
 
