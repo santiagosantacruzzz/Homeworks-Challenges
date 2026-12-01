@@ -119,7 +119,9 @@ export default function Checkout() {
         )}
 
         <label className={styles.label}>
-          Nota para la tienda <span className={styles.optional}>(opcional)</span>
+          <span>
+            Nota para la tienda <span className={styles.optional}>(opcional)</span>
+          </span>
           <textarea
             className={styles.input}
             rows={2}
