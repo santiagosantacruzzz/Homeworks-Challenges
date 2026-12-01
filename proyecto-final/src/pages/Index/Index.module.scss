@@ -1,0 +1,110 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(280px, 1fr);
+  gap: 1.75rem;
+  align-items: start;
+  @include tablet {
+    grid-template-columns: 1fr;
+  }
+}
+
+// Separadores de categoría como pestañas de carpeta
+.dividers {
+  display: flex;
+  gap: 0.35rem;
+  overflow-x: auto;
+  padding: 0.5rem 0.2rem 0;
+  border-bottom: 3px solid $ink;
+  scrollbar-width: thin;
+}
+
+.divider {
+  flex: none;
+  padding: 0.6rem 1rem 0.5rem;
+  border: 2px solid $ink;
+  border-bottom: 0;
+  border-radius: 10px 10px 0 0;
+  background: $paper-2;
+  font-weight: 700;
+  cursor: pointer;
+  transform: translateY(3px);
+  &:hover {
+    background: $paper;
+  }
+}
+
+.current {
+  background: $ink;
+  color: $paper;
+  &:hover {
+    background: $ink;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.6rem 1.25rem;
+}
+
+.empty {
+  padding: 3rem 1rem;
+  text-align: center;
+  border: 2px dashed $ink;
+  background: rgba(251, 246, 234, 0.6);
+}
+
+.emptyTitle {
+  font: 400 1.8rem $display;
+  margin: 0 0 0.4rem;
+}
+
+.reset {
+  @include button;
+  margin-top: 0.8rem;
+}
+
+// Pedacito de tirilla flotando abajo
+.receiptPeek {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 900;
+  display: grid;
+  gap: 0.1rem;
+  min-width: 200px;
+  padding: 0.9rem 1rem 1rem;
+  background: #fff;
+  border: 2px solid $ink;
+  font-family: $mono;
+  text-decoration: none;
+  box-shadow: $shadow;
+  @include torn(top, #fff);
+  &::after {
+    top: -9px;
+  }
+  strong {
+    font-size: 1.3rem;
+    color: $red;
+  }
+  animation: peek 0.3s ease-out;
+}
+
+.peekGo {
+  margin-top: 0.3rem;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+@keyframes peek {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+}
